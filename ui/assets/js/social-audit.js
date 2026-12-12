@@ -26,22 +26,18 @@
         $('social-facility').add(new Option(`${item.facilityName} — ${item.facilityNIN}`, item.facilityNIN));
       });
       $('social-date').min = new Date().toISOString().slice(0, 10);
+      const reports = document.createElement('a');
+      reports.href = '/admin/social-audit-reports';
+      reports.className = 'social-audit-report-link';
+      reports.innerHTML = '<i class="bi bi-bar-chart-line" aria-hidden="true"></i> View Social Audit reports';
+      document.querySelector('.social-head')?.append(reports);
     } catch (error) {
       message(error.message);
     }
   }
 
-  async function loadGeneratedQr(surveyUrl) {
-    const response = await fetch(
-      `/ui/qr-image.php?format=svg&data=${encodeURIComponent(location.origin + surveyUrl)}`,
-      { credentials: 'same-origin', cache: 'no-store' }
-    );
-    const svg = await response.text();
-    if (!response.ok || !svg.includes('<svg')) {
-      throw new Error('Unable to generate the QR image.');
-    }
-    return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
-  }
+  const generatedQrUrl = (surveyUrl) =>
+    `/ui/qr-image.php?format=svg&data=${encodeURIComponent(location.origin + surveyUrl)}`;
 
   $('social-audit-form').addEventListener('submit', async (event) => {
     event.preventDefault();
@@ -61,12 +57,13 @@
       $('social-date-name').textContent = data.survey_date;
       $('social-open').href = data.survey_url;
       $('social-result').hidden = false;
-      try {
-        qr.src = await loadGeneratedQr(data.survey_url);
-        message('');
-      } catch (error) {
+      qr.onload = () => message('');
+      qr.onerror = () => {
+        qr.onerror = null;
+        qr.src = '/ui/assets/icons/qr.svg';
         message('The QR image could not be created. Use “Open public survey” to continue.');
-      }
+      };
+      qr.src = generatedQrUrl(data.survey_url);
     } catch (error) {
       message(error.message);
     }

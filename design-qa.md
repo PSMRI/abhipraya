@@ -34,3 +34,12 @@ No controllable in-app browser surface is available in the current session, so a
 4. Verify keyboard use of the facility combobox, focus states, and contrast in light and dark themes.
 
 final result: blocked
+
+## Social Audit report dashboard — 2026-12-12
+
+- Reference: user-supplied Social Audit dashboard image. The implementation follows its filter → KPI → indicator-priority → facility-performance hierarchy, without copying Bihar-specific sample figures.
+- Implemented route: `/admin/social-audit-reports`.
+- Visual verification status: blocked. The local application server at `localhost:92` was not reachable from the current verification environment, and the page is protected by administrator authentication.
+- Static verification: PHP lint passed for the new report API and route files; JavaScript syntax checks passed for the dashboard controller; `git diff --check` passed.
+
+final result: blocked

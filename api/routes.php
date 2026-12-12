@@ -22,6 +22,7 @@ return [
         '/v1/public-survey/questions' => $module('public-survey', 'questions'),
         '/v1/public-survey/resolve' => $module('public-survey', 'resolve'),
         '/v1/social-audit/resolve' => $module('social-audit', 'resolve'),
+        '/v1/social-audit/report' => $module('social-audit', 'report'),
         '/v1/boundaries' => $module('boundaries', 'list'),
         '/v1/boundaries/{code}' => $module('boundaries', 'get'),
     ],

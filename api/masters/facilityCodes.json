@@ -174086,7 +174086,7 @@
     "facilityType": "HSC",
     "stateCode": "10",
     "districtCode": "190",
-    "districtName": "Sitamarhi",
+    "districtName": "Banka",
     "blockCode": "1350"
   },
   {
@@ -175374,7 +175374,7 @@
     "facilityType": "HSC",
     "stateCode": "10",
     "districtCode": "206",
-    "districtName": "Sitamarhi",
+    "districtName": "Madhubani",
     "blockCode": "1094"
   },
   {
@@ -175780,7 +175780,7 @@
     "facilityType": "HSC",
     "stateCode": "10",
     "districtCode": "198",
-    "districtName": "Sitamarhi",
+    "districtName": "Jamui",
     "blockCode": "1533"
   },
   {
@@ -175962,7 +175962,7 @@
     "facilityType": "HSC",
     "stateCode": "10",
     "districtCode": "200",
-    "districtName": "Sitamarhi",
+    "districtName": "Kaimur",
     "blockCode": "1449"
   },
   {
@@ -176228,7 +176228,7 @@
     "facilityType": "HSC",
     "stateCode": "10",
     "districtCode": "200",
-    "districtName": "Sitamarhi",
+    "districtName": "Kaimur",
     "blockCode": "1449"
   },
   {
@@ -176956,7 +176956,7 @@
     "facilityType": "HSC",
     "stateCode": "10",
     "districtCode": "191",
-    "districtName": "Sitamarhi",
+    "districtName": "Begusarai",
     "blockCode": "1304"
   },
   {
@@ -195172,10 +195172,10 @@
     "langCode": 1, "facilityNIN": 6762817861, "facilityName": "RH Raniganj", "facilityAddress": "Araria", "facilityLat": "26.08686", "facilityLong": "87.2353", "facilityType": "RH", "stateCode": "10", "districtCode": "188", "districtName": "Araria", "blockCode": "0", "geo_radius": "500"
   },
   {
-    "langCode": 1, "facilityNIN": 1121148173, "facilityName": "SDH Raxaul ", "facilityAddress": "Cham.(E)", "facilityLat": "25.49677", "facilityLong": "86.12974", "facilityType": "SDH", "stateCode": "10", "districtCode": "213", "districtName": "Purbi Champaran", "blockCode": "0", "geo_radius": "500"
+    "langCode": 1, "facilityNIN": 1121148173, "facilityName": "SDH Raxaul ", "facilityAddress": "Cham.(E)", "facilityLat": "25.49677", "facilityLong": "86.12974", "facilityType": "SDH", "stateCode": "10", "districtCode": "213", "districtName": "Purvi Champaran", "blockCode": "0", "geo_radius": "500"
   },
   {
-    "langCode": 1, "facilityNIN": 7472441370, "facilityName": "RH, Adhoura", "facilityAddress": "Kaimur", "facilityLat": "24.69782", "facilityLong": "83.61486", "facilityType": "RH", "stateCode": "10", "districtCode": "200", "districtName": "Kaimur (Bhabua)", "blockCode": "0", "geo_radius": "500"
+    "langCode": 1, "facilityNIN": 7472441370, "facilityName": "RH, Adhoura", "facilityAddress": "Kaimur", "facilityLat": "24.69782", "facilityLong": "83.61486", "facilityType": "RH", "stateCode": "10", "districtCode": "200", "districtName": "Kaimur", "blockCode": "0", "geo_radius": "500"
   },
   {
     "langCode": 1, "facilityNIN": 1225263324, "facilityName": "RH, Pandaul", "facilityAddress": "Madhubani", "facilityLat": "26.2137", "facilityLong": "86.11433", "facilityType": "RH", "stateCode": "10", "districtCode": "206", "districtName": "Madhubani", "blockCode": "0", "geo_radius": "500"

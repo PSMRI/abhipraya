@@ -149,6 +149,19 @@
     });
   }
 
+  async function loadSquareQr(source) {
+    const response = await fetch(source, { credentials: 'same-origin', cache: 'no-store' });
+    if (!response.ok) throw new Error('Unable to prepare the QR image.');
+    const contentType = response.headers.get('content-type') || '';
+    if (!contentType.includes('svg')) return loadImage(URL.createObjectURL(await response.blob()));
+    const markup = await response.text();
+    const viewBox = markup.match(/\bviewBox=(['"])(.*?)\1/i)?.[2] || '0 0 41 41';
+    // Normalise SVG dimensions before canvas rendering. This avoids the IIS
+    // browser decoder using a tall intrinsic SVG size for an otherwise square QR.
+    const squareSvg = markup.replace(/<svg\b[^>]*>/i, `<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="${viewBox}" preserveAspectRatio="none">`);
+    return loadImage(URL.createObjectURL(new Blob([squareSvg], { type: 'image/svg+xml' })));
+  }
+
   function fitText(context, text, maximumWidth, initialSize) {
     let size = initialSize;
     context.font = `700 ${size}px Arial, sans-serif`;
@@ -159,7 +172,7 @@
   }
 
   async function createPoster(data) {
-    const qrSource = `/ui/qr-image.php?data=${encodeURIComponent(data.survey_url)}`;
+    const qrSource = `/ui/qr-image.php?format=png&data=${encodeURIComponent(data.survey_url)}`;
     const templateSource = '/ui/assets/img/qr-poster-template.jpg';
     const qrImage = document.getElementById('qr-image');
     const poster = document.getElementById('qr-poster');
@@ -192,6 +205,12 @@
       context.fillRect(x - quietZone, y - quietZone, size + quietZone * 2, size + quietZone * 2);
       context.imageSmoothingEnabled = false;
       context.drawImage(generatedQr, x, y, size, size);
+      // Restore the phone-outline artwork above the QR panel, keeping the
+      // frame visible without obscuring the scan code.
+      context.save();
+      context.globalCompositeOperation = 'multiply';
+      context.drawImage(template, 0, 0);
+      context.restore();
 
       posterDataUrl = canvas.toDataURL('image/png');
       poster.src = posterDataUrl;

@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 $data = trim((string) ($_GET['data'] ?? ''));
 if ($data === '' || strlen($data) > 1000) { http_response_code(400); exit; }
+$png = strtolower((string) ($_GET['format'] ?? '')) === 'png';
 
 $autoload = dirname(__DIR__) . '/vendor/autoload.php';
 if (is_file($autoload)) {
@@ -13,16 +14,27 @@ if (is_file($autoload)) {
              * not require the optional GD extension, which is unavailable on
              * some production IIS/PHP installations. */
             $options = new \chillerlan\QRCode\QROptions([
-                'outputInterface' => \chillerlan\QRCode\Output\QRMarkupSVG::class,
+                'outputInterface' => $png ? \chillerlan\QRCode\Output\QRGdImagePNG::class : \chillerlan\QRCode\Output\QRMarkupSVG::class,
                 'outputBase64' => false,
                 'eccLevel' => 'M',
+                'scale' => 12,
             ]);
             $svg = (new \chillerlan\QRCode\QRCode($options))->render($data);
+            if ($png && is_string($svg) && $svg !== '') {
+                header('Content-Type: image/png');
+                header('Cache-Control: private, no-store');
+                echo $svg;
+                exit;
+            }
             $svgStart = ltrim((string) $svg);
             if (
                 is_string($svg)
                 && (str_starts_with($svgStart, '<svg') || str_starts_with($svgStart, '<?xml'))
             ) {
+                // SVG markup has a square viewBox but no intrinsic dimensions.
+                // Explicit dimensions prevent browser canvas rendering from
+                // stretching the QR when it is composed into a poster.
+                $svg = preg_replace('/<svg\\b/', '<svg width="700" height="700"', $svgStart, 1) ?: $svgStart;
                 header('Content-Type: image/svg+xml; charset=utf-8');
                 header('Cache-Control: private, no-store');
                 echo $svg;

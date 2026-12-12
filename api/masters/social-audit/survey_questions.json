@@ -1,243 +1,38 @@
 {
   "survey_id": "hwc_monthly_feedback",
   "audio_prompts": {
-    "language_select": {
-      "hi": "ui/assets/audio/social-audit/hi/language_select.mp3",
-      "en": "ui/assets/audio/social-audit/en/language_select.mp3"
-    },
-    "yes": {
-      "hi": "ui/assets/audio/social-audit/hi/yes.mp3",
-      "en": "ui/assets/audio/social-audit/en/yes.mp3"
-    },
-    "no": {
-      "hi": "ui/assets/audio/social-audit/hi/no.mp3",
-      "en": "ui/assets/audio/social-audit/en/no.mp3"
-    },
-    "dk": {
-      "hi": "ui/assets/audio/social-audit/hi/dk.mp3",
-      "en": "ui/assets/audio/social-audit/en/dk.mp3"
-    },
-     "thank_you": {
-    "hi": "ui/assets/audio/social-audit/hi/thanks.mp3",
-    "en": "ui/assets/audio/social-audit/en/thanks.mp3"
-  }
+    "language_select": { "hi": "ui/assets/audio/social-audit/hi/language_select.mp3", "en": "ui/assets/audio/social-audit/en/language_select.mp3" },
+    "thank_you": { "hi": "ui/assets/audio/social-audit/hi/thanks.mp3", "en": "ui/assets/audio/social-audit/en/thanks.mp3" }
   },
   "questions": [
-    {
-      "id": "Q1",
-      "type": "yes_no",
-      "text": {
-        "en": "Is CHO available at SC-HWC regularly?",
-        "hi": "क्या सीएचओ (CHO) एससी-एचडब्ल्यूसी (SC-HWC) पर नियमित रूप से उपलब्ध रहते हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q1.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q1.mp3"
-      }
-    },
-    {
-      "id": "Q2",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are outpatient (OPD) services for fever, cough, diarrhea, minor injuries, etc. provided regularly?",
-        "hi": "क्या बुखार, खाँसी, दस्त, हल्की चोट आदि के लिए बाह्य रोगी (OPD) सेवाएँ नियमित रूप से उपलब्ध हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q2.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q2.mp3"
-      }
-    },
-    {
-      "id": "Q3",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are ANC services provided in your area regularly?",
-        "hi": "क्या आपके क्षेत्र में एएनसी (ANC) सेवाएँ नियमित रूप से प्रदान की जाती हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q3.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q3.mp3"
-      }
-    },
-    {
-      "id": "Q4",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are normal deliveries conducted at centre regularly? Special emphasis on inclusivity of services",
-        "hi": "क्या केन्द्र पर सामान्य प्रसव नियमित रूप से कराए जाते हैं? सेवाओं की समावेशन-उन्मुखता (Inclusivity) पर विशेष जोर दिया जाता है या नहीं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q4.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q4.mp3"
-      }
-    },
-    {
-      "id": "Q5",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are immunization services provided in your area regularly?",
-        "hi": "क्या आपके क्षेत्र में टीकाकरण सेवाएँ नियमित रूप से प्रदान की जाती हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q5.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q5.mp3"
-      }
-    },
-    {
-      "id": "Q6",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are Family Planning services available in your area regularly?",
-        "hi": "क्या आपके क्षेत्र में परिवार नियोजन सेवाएँ नियमित रूप से उपलब्ध हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q6.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q6.mp3"
-      }
-    },
-    {
-      "id": "Q7",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Is Tuberculosis testing and treatment available at HWC regularly?",
-        "hi": "क्या एचडब्ल्यूसी (HWC) पर क्षय रोग (टीबी) की जाँच और उपचार नियमित रूप से उपलब्ध है?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q7.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q7.mp3"
-      }
-    },
-    {
-      "id": "Q8",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are testing services for chronic conditions, such as, diabetes, hypertension and cancers provided at HWC regularly?",
-        "hi": "क्या एचडब्ल्यूसी पर मधुमेह, उच्च रक्तचाप और कैंसर जैसी दीर्घकालिक बीमारियों की जाँच सेवाएँ नियमित रूप से उपलब्ध हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q8.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q8.mp3"
-      }
-    },
-    {
-      "id": "Q9",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are patients of Diabetes, Hypertension followed up regularly?",
-        "hi": "क्या मधुमेह और उच्च रक्तचाप के रोगियों की नियमित रूप से फॉलो-अप जाँच की जाती है?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q9.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q9.mp3"
-      }
-    },
-    {
-      "id": "Q10",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are malaria testing services available at HWC regularly?",
-        "hi": "क्या एचडब्ल्यूसी पर मलेरिया की जाँच सेवाएँ नियमित रूप से उपलब्ध हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q10.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q10.mp3"
-      }
-    },
-    {
-      "id": "Q11",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are VHND sessions conducted in your area regularly?",
-        "hi": "क्या आपके क्षेत्र में वीएचएनडी (VHND) सत्र नियमित रूप से आयोजित किए जाते हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q11.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q11.mp3"
-      }
-    },
-    {
-      "id": "Q12",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are yoga sessions conducted at HWC regularly?",
-        "hi": "क्या एचडब्ल्यूसी पर योग सत्र नियमित रूप से आयोजित किए जाते हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q12.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q12.mp3"
-      }
-    },
-    {
-      "id": "Q13",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Is referral transport facility available in your area regularly?",
-        "hi": "क्या आपके क्षेत्र में रेफरल परिवहन सुविधा नियमित रूप से उपलब्ध है?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q13.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q13.mp3"
-      }
-    },
-    {
-      "id": "Q14",
-      "type": "yes_no_dk",
-      "text": {
-        "en": "Are medicines available at HWC regularly for fever, cold, diarrhea, diabetes, hypertension and other ailments?",
-        "hi": "क्या एचडब्ल्यूसी पर बुखार, सर्दी, दस्त, मधुमेह, उच्च रक्तचाप तथा अन्य रोगों के लिए दवाएँ नियमित रूप से उपलब्ध रहती हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q14.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q14.mp3"
-      }
-    },
-    {
-      "id": "Q15",
-      "type": "yes_no",
-      "text": {
-        "en": "Are you happy with the staff behavior at HWC?",
-        "hi": "क्या आप एचडब्ल्यूसी पर स्टाफ के व्यवहार से संतुष्ट हैं?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q15.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q15.mp3"
-      }
-    },
-    {
-      "id": "Q16",
-      "type": "yes_no",
-      "text": {
-        "en": "Do you incur any expenditure in seeking health services at SHC-HWC?",
-        "hi": "क्या एसएचसी-एचडब्ल्यूसी (SHC-HWC) पर स्वास्थ्य सेवाएँ लेते समय आपका कोई खर्च होता है?"
-      },
-      "audio": {
-        "en": "ui/assets/audio/social-audit/en/Q16.mp3",
-        "hi": "ui/assets/audio/social-audit/hi/Q16.mp3"
-      }
-    }
+    { "id":"Q1", "type":"yes_no_sometimes_dk", "text":{"en":"Is this Ayushman Arogya Mandir open from 9 AM to 5 PM, Monday to Saturday?","hi":"क्या यह आयुष्मान आरोग्य मंदिर सोमवार से शनिवार तक प्रातः 9:00 बजे से सायं 5:00 बजे तक संचालित रहता है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q1.mp3","hi":"ui/assets/audio/social-audit/hi/Q1.mp3"} },
+    { "id":"Q2", "type":"yes_no_sometimes_dk", "text":{"en":"Are the CHO or ANM regularly available at this Ayushman Arogya Mandir?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में CHO या ANM नियमित रूप से उपलब्ध रहते हैं?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q2.mp3","hi":"ui/assets/audio/social-audit/hi/Q2.mp3"} },
+    { "id":"Q3", "type":"yes_no", "text":{"en":"Does the waiting area have adequate chairs, fans, drinking water, and clean toilets?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में प्रतीक्षा क्षेत्र (वेटिंग एरिया) में बैठने के लिए पर्याप्त कुर्सियाँ, पंखे, पीने का पानी तथा स्वच्छ शौचालय की सुविधा उपलब्ध है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q3.mp3","hi":"ui/assets/audio/social-audit/hi/Q3.mp3"} },
+    { "id":"Q4", "type":"yes_no_sometimes_dk", "text":{"en":"Do pregnant women receive regular antenatal check-ups, including blood-pressure and blood tests, and necessary advice?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में गर्भवती महिलाओं को प्रसव से पहले नियमित जाँच (एएनसी), जैसे रक्तचाप की जाँच, खून की जाँच एवं आवश्यक सलाह उपलब्ध कराई जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q4.mp3","hi":"ui/assets/audio/social-audit/hi/Q4.mp3"} },
+    { "id":"Q5", "type":"yes_no_sometimes_dk", "text":{"en":"Are privacy arrangements made when pregnant women are examined?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में गर्भवती महिलाओं की जाँच के दौरान उनकी गोपनीयता के लिए शारीरिक जांच के समय पर्दा, अलग जांच कक्ष या अन्य उचित व्यवस्था का ध्यान रखा जाता है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q5.mp3","hi":"ui/assets/audio/social-audit/hi/Q5.mp3"} },
+    { "id":"Q6", "type":"yes_no_sometimes_dk", "text":{"en":"Are health check-ups and weighing for newborns and young children, and breastfeeding advice, available?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में नवजात शिशुओं एवं छोटे बच्चों की स्वास्थ्य जाँच, वज़न मापने की सुविधा एवं स्तनपान संबंधी सलाह उपलब्ध कराई जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q6.mp3","hi":"ui/assets/audio/social-audit/hi/Q6.mp3"} },
+    { "id":"Q7", "type":"yes_no_sometimes_dk", "text":{"en":"Are immunization and VHSND sessions regularly organized for pregnant women and children in your area?","hi":"क्या आपके क्षेत्र में गर्भवती महिलाओं और बच्चों के लिए टीकाकरण, ग्राम स्वास्थ्य, स्वच्छता एवं पोषण दिवस (VHSND) नियमित रूप से आयोजित किया जाता है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q7.mp3","hi":"ui/assets/audio/social-audit/hi/Q7.mp3"} },
+    { "id":"Q8", "type":"yes_no_sometimes_dk", "text":{"en":"Are adolescent health problems identified, examined, and treated or referred when needed?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में किशोर एवं किशोरी के स्वास्थ्य संबंधी समस्याओं की पहचान, जाँच एवं आवश्यक उपचार/रेफरल की सुविधा उपलब्ध है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q8.mp3","hi":"ui/assets/audio/social-audit/hi/Q8.mp3"} },
+    { "id":"Q9", "type":"yes_no_sometimes_dk", "text":{"en":"Are family-planning services, advice, and referral available when needed?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में परिवार नियोजन से संबंधित सेवाएँ, जैसे गर्भनिरोधक गोलियाँ (माला-एन, छाया,ई-पिल ), अंतरा, कंडोम,  आईयूसीडी, आवश्यक सलाह एवं जरूरत पड़ने पर उच्च स्वास्थ्य केंद्र में भेजने की सुविधा उपलब्ध रहती हैं?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q9.mp3","hi":"ui/assets/audio/social-audit/hi/Q9.mp3"} },
+    { "id":"Q10", "type":"yes_no_sometimes_dk", "text":{"en":"Are tuberculosis testing and regular follow-up during treatment available?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में आयुष्मान आरोग्य मंदिर में टीबी की जाँच तथा उपचार के दौरान नियमित फॉलो-अप की सुविधा उपलब्ध कराई जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q10.mp3","hi":"ui/assets/audio/social-audit/hi/Q10.mp3"} },
+    { "id":"Q11", "type":"yes_no_sometimes_dk", "text":{"en":"Are malaria testing and regular follow-up during treatment available?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में मलेरिया की जाँच तथा उपचार के दौरान नियमित फॉलो-अप की सुविधा उपलब्ध कराई जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q11.mp3","hi":"ui/assets/audio/social-audit/hi/Q11.mp3"} },
+    { "id":"Q12", "type":"yes_no_sometimes_dk", "text":{"en":"Are OPD examination and treatment services available for fever, cough, cold, diarrhoea, minor injuries, and skin problems?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में बुखार, खाँसी, सर्दी, दस्त, हल्की चोट एवं त्वचा सम्बंधित समस्याओं के लिए ओपीडी में जाँच एवं उपचार की सुविधा उपलब्ध है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q12.mp3","hi":"ui/assets/audio/social-audit/hi/Q12.mp3"} },
+    { "id":"Q13", "type":"yes_no", "text":{"en":"Is teleconsultation by telephone or video available?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में टेली-कंसल्टेशन (दूरभाष/वीडियो परामर्श) की सुविधा उपलब्ध कराई जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q13.mp3","hi":"ui/assets/audio/social-audit/hi/Q13.mp3"} },
+    { "id":"Q14", "type":"yes_no_sometimes_dk", "text":{"en":"Are people aged 30 years and above screened for diabetes and blood pressure?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में 30 वर्ष एवं उससे अधिक आयु के लोगों की डायबिटीज एवं बीपी की जाँच की जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q14.mp3","hi":"ui/assets/audio/social-audit/hi/Q14.mp3"} },
+    { "id":"Q15", "type":"yes_no_sometimes_dk", "text":{"en":"Do people with diabetes or high blood pressure receive regular follow-up and necessary medicines?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में डायबिटीज, बीपी के मरीजों का नियमित फॉलो-अप किया जाता है और आवश्यक दवाएँ मिलती हैं?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q15.mp3","hi":"ui/assets/audio/social-audit/hi/Q15.mp3"} },
+    { "id":"Q16", "type":"yes_no_sometimes_dk", "text":{"en":"Are common teeth, mouth, and eye problems examined and referred when necessary?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में दाँत, मुँह, आँख से संबंधित समस्याओं की सामान्य जाँच एवं आवश्यकता होने पर उच्च स्वास्थ्य केंद्र में रेफर किया जाता है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q16.mp3","hi":"ui/assets/audio/social-audit/hi/Q16.mp3"} },
+    { "id":"Q17", "type":"yes_no_sometimes_dk", "text":{"en":"Are common nose, throat, and ear problems examined and referred when necessary?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में नाक, गले एवं कान से संबंधित समस्याओं की सामान्य जाँच एवं आवश्यकता होने पर उच्च स्वास्थ्य केंद्र में रेफर किया जाता है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q17.mp3","hi":"ui/assets/audio/social-audit/hi/Q17.mp3"} },
+    { "id":"Q18", "type":"yes_no_sometimes_dk", "text":{"en":"Are older people and patients with long-term serious illness given special care, including home visits when needed?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में बुजुर्गों और लंबे समय से गंभीर बीमारी से पीड़ित मरीजों की देखभाल पर विशेष ध्यान दिया जाता है एवं आवश्यकतानुसार घर का दौरा (होम विज़िट) कर उनको स्वास्थ्य संबंधी सुविधा प्रदान की जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q18.mp3","hi":"ui/assets/audio/social-audit/hi/Q18.mp3"} },
+    { "id":"Q19", "type":"yes_no", "text":{"en":"For serious illness or an emergency, are first aid, ambulance, and referral services available when needed?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में गंभीर बीमारी या आपातस्थिति में प्राथमिक उपचार, एम्बुलेंस सेवा एवं जरूरत पड़ने पर उच्च स्वास्थ्य केंद्र में भेजने की सुविधा उपलब्ध कराई जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q19.mp3","hi":"ui/assets/audio/social-audit/hi/Q19.mp3"} },
+    { "id":"Q20", "type":"yes_no", "text":{"en":"Is counselling available for mental stress, sadness, and de-addiction?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में मानसिक तनाव, उदासी एवं नशामुक्ति से संबंधित सलाह मिलती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q20.mp3","hi":"ui/assets/audio/social-audit/hi/Q20.mp3"} },
+    { "id":"Q21", "type":"yes_no", "text":{"en":"Are yoga sessions held two days every week?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में प्रत्येक सप्ताह दो दिन योग सत्र आयोजित किए जाते हैं?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q21.mp3","hi":"ui/assets/audio/social-audit/hi/Q21.mp3"} },
+    { "id":"Q22", "type":"yes_no_sometimes_dk", "text":{"en":"Is an Ayushman Arogya camp (Ayushman Mela) organized every month?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में प्रत्येक माह आयुष्मान आरोग्य शिविर (आयुष्मान मेला) का आयोजन किया जाता है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q22.mp3","hi":"ui/assets/audio/social-audit/hi/Q22.mp3"} },
+    { "id":"Q23", "type":"yes_no_sometimes_dk", "text":{"en":"Is a Jan Arogya Samiti (JAS) meeting held every month?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में प्रत्येक माह जन आरोग्य समिति (JAS) की बैठक आयोजित की जाती है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q23.mp3","hi":"ui/assets/audio/social-audit/hi/Q23.mp3"} },
+    { "id":"Q24", "type":"yes_no", "text":{"en":"Is your treatment here generally provided without any cost?","hi":"क्या इस आयुष्मान आरोग्य मंदिर में आपका इलाज सामान्यतः बिना किसी खर्च के हो जाता है?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q24.mp3","hi":"ui/assets/audio/social-audit/hi/Q24.mp3"} },
+    { "id":"Q25", "type":"yes_no", "text":{"en":"Were you treated respectfully, listened to carefully, and given necessary information clearly?","hi":"क्या आपके अनुभव के अनुसार इस आयुष्मान आरोग्य मंदिर में आपके साथ सम्मानपूर्वक व्यवहार किया गया, आपकी बात ध्यान से सुनी गई तथा आवश्यक जानकारी स्पष्ट रूप से समझाई गई?"}, "audio":{"en":"ui/assets/audio/social-audit/en/Q25.mp3","hi":"ui/assets/audio/social-audit/hi/Q25.mp3"} }
   ],
   "answer_options": {
-    "yes_no": {
-      "en": [
-        { "value": "yes", "label": "Yes 🙂" },
-        { "value": "no", "label": "No ☹" }
-      ],
-      "hi": [
-        { "value": "yes", "label": "हाँ 🙂" },
-        { "value": "no", "label": "नहीं ☹" }
-      ]
-    },
-    "yes_no_dk": {
-      "en": [
-        { "value": "yes", "label": "Yes 🙂" },
-        { "value": "no", "label": "No ☹" },
-        { "value": "dk", "label": "Don't know 😐" }
-      ],
-      "hi": [
-        { "value": "yes", "label": "हाँ 🙂" },
-        { "value": "no", "label": "नहीं ☹" },
-        { "value": "dk", "label": "पता नहीं 😐" }
-      ]
-    }
+    "yes_no": { "en":[{"value":"yes","label":"Yes 🙂"},{"value":"no","label":"No ☹"}], "hi":[{"value":"yes","label":"हाँ 🙂"},{"value":"no","label":"नहीं ☹"}] },
+    "yes_no_sometimes_dk": { "en":[{"value":"yes","label":"Yes 🙂"},{"value":"no","label":"No ☹"},{"value":"sometimes","label":"Sometimes 🤔"},{"value":"dk","label":"Don't know 😐"}], "hi":[{"value":"yes","label":"हाँ 🙂"},{"value":"no","label":"नहीं ☹"},{"value":"sometimes","label":"कभी-कभी 🤔"},{"value":"dk","label":"पता नहीं 😐"}] }
   }
 }
