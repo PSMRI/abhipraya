@@ -384,6 +384,28 @@
     byId('report-facility-count').textContent = number.format(Number(summary.facility_count) || 0);
   }
 
+  function setSummaryLabels(total, score, facilities) {
+    byId('report-total-label').textContent = total;
+    byId('report-score-label').textContent = score;
+    byId('report-facility-label').textContent = facilities;
+  }
+
+  function renderSocialAuditReport(data) {
+    const overview = data.overview || {};
+    setSummaryLabels('Responses received', 'Overall compliance', 'Facilities audited');
+    byId('report-total').textContent = number.format(Number(overview.submissions) || 0);
+    byId('report-score').textContent = `${(Number(overview.compliance) || 0).toFixed(1)}%`;
+    byId('report-score-stars').innerHTML = '';
+    byId('report-score-stars').setAttribute('aria-label', 'Overall Social Audit compliance');
+    byId('report-facility-count').textContent = number.format(Number(overview.facilities) || 0);
+    const headers = ['District', 'Block', 'Facility NIN', 'Facility', 'Audit month', 'Participants', 'Answers analysed', 'Compliance'];
+    const rows = (data.export_rows || []).map((item) => [item.district_name, item.block_name, item.facility_nin, item.facility_name, item.audit_month, item.participants, item.answers, `${(Number(item.compliance) || 0).toFixed(1)}%`]);
+    setHeaders(headers);
+    byId('report-table-body').innerHTML = rows.length ? rows.map((row) => `<tr>${row.map((value) => `<td>${escapeHtml(value ?? '')}</td>`).join('')}</tr>`).join('') : `<tr><td colspan="${headers.length}" class="empty">No completed Social Audit responses match these filters.</td></tr>`;
+    currentExport = { headers, rows, fileName: `abhipraya-social-audit-${byId('report-from').value || 'all'}-${byId('report-to').value || 'dates'}` };
+    return rows.length;
+  }
+
   function contextLabel() {
     const type = byId('report-type').selectedOptions[0].textContent;
     const facility = byId('report-facility').selectedOptions[0].textContent;
@@ -415,6 +437,20 @@
     try {
       const query = reportFilters().toString();
       const reportType = byId('report-type').value;
+      if (reportType === 'social_audit') {
+        const payload = await api(`/api/v1/social-audit/report${query ? `?${query}` : ''}`);
+        const rowCount = renderSocialAuditReport(payload.data || {});
+        const context = contextLabel();
+        byId('result-title').textContent = 'Social Audit report';
+        byId('result-period').textContent = `${context.scope} · ${context.period}`;
+        byId('report-context').textContent = `${context.scope} · ${context.period}`;
+        byId('report-generated-at').textContent = `Generated ${new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date())}`;
+        byId('report-empty').hidden = true;
+        byId('report-result').hidden = false;
+        byId('download-csv').disabled = rowCount === 0;
+        byId('print-report').disabled = false;
+        return;
+      }
       const reportQuery = new URLSearchParams(query);
       if (reportType === 'distributions') reportQuery.set('include_distributions', '1');
       const encodedQuery = reportQuery.toString();
@@ -427,6 +463,7 @@
         categories: payload.data?.categories || []
       };
       const type = reportType;
+      setSummaryLabels('Total feedback', 'Average score', 'Facilities');
       renderSummary(data.summary);
       const rowCount = renderTable(type, data);
       const context = contextLabel();
@@ -495,8 +532,15 @@
   byId('report-from').value = isoDate(new Date(now.getFullYear(), now.getMonth(), 1));
   byId('report-form').addEventListener('submit', generateReport);
   byId('report-type').addEventListener('change', () => {
-    const districtReport = byId('report-type').value === 'districts';
+    const selectedType = byId('report-type').value;
+    const districtReport = selectedType === 'districts' || selectedType === 'social_audit';
+    const socialAuditReport = selectedType === 'social_audit';
     byId('report-district-field').hidden = !districtReport;
+    byId('report-department-field').hidden = socialAuditReport;
+    byId('report-survey-version-field').hidden = socialAuditReport;
+    byId('generate-report').innerHTML = socialAuditReport
+      ? '<i class="bi bi-file-earmark-text" aria-hidden="true"></i>Generate Social Audit report'
+      : '<i class="bi bi-file-earmark-text" aria-hidden="true"></i>Generate report';
     if (!districtReport) {
       byId('report-district').value = '';
       loadDistrictFacilities();

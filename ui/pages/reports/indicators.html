@@ -53,6 +53,7 @@
             <option value="departments">Department performance</option>
             <option value="questions">Indicator-wise report</option>
             <option value="distributions">Indicator distributions</option>
+            <option value="social_audit">Social Audit report</option>
           </select>
         </label>
         <label class="report-field" id="report-district-field" hidden><span>District</span><select id="report-district"><option value="">All districts</option></select></label>
@@ -64,8 +65,8 @@
           </div>
           <select id="report-facility" data-search-disabled><option value="">All permitted facilities</option></select>
         </label>
-        <label class="report-field"><span>Department</span><select id="report-department"><option value="">All departments</option></select></label>
-        <label class="report-field"><span>Survey version</span><select id="report-survey-version"><option value="">All survey versions</option></select></label>
+        <label class="report-field" id="report-department-field"><span>Department</span><select id="report-department"><option value="">All departments</option></select></label>
+        <label class="report-field" id="report-survey-version-field"><span>Survey version</span><select id="report-survey-version"><option value="">All survey versions</option></select></label>
         <div class="date-fields">
           <label class="report-field"><span>From</span><input id="report-from" type="date"></label>
           <label class="report-field"><span>To</span><input id="report-to" type="date"></label>
@@ -95,9 +96,9 @@
             <div><h2 id="result-title">Feedback report</h2><p id="result-period"></p></div>
           </div>
           <div class="report-summary">
-            <article><span>Total feedback</span><strong id="report-total">0</strong></article>
-            <article><span>Average score</span><strong id="report-score">--</strong><small id="report-score-stars" class="report-stars" aria-label="No average score available"></small></article>
-            <article><span>Facilities</span><strong id="report-facility-count">0</strong></article>
+            <article><span id="report-total-label">Total feedback</span><strong id="report-total">0</strong></article>
+            <article><span id="report-score-label">Average score</span><strong id="report-score">--</strong><small id="report-score-stars" class="report-stars" aria-label="No average score available"></small></article>
+            <article><span id="report-facility-label">Facilities</span><strong id="report-facility-count">0</strong></article>
           </div>
           <div class="report-table-wrap">
             <table><thead id="report-table-head"></thead><tbody id="report-table-body"></tbody></table>
@@ -111,6 +112,6 @@
 
   <script src="/ui/assets/js/admin-language.js?v=20260907-reports-hindi"></script>
   <script src="/ui/assets/js/app-shell-v2.js"></script>
-  <script src="/ui/assets/js/reports-home.js?v=20260907-facility-search"></script>
+  <script src="/ui/assets/js/reports-home.js?v=20261214-social-audit-inline"></script>
 </body>
 </html>

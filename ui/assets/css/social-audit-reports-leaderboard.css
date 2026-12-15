@@ -1,1 +1,2 @@
 .sa-report-page .sa-side .sa-leaderboard{padding:9px!important}.sa-report-page #sa-district-list{max-height:230px!important;overflow-y:auto!important;padding-right:4px}.sa-report-page #sa-district-list::-webkit-scrollbar{width:6px}.sa-report-page #sa-district-list::-webkit-scrollbar-thumb{background:#b8c6cb;border-radius:99px}
+.sa-report-page.is-single-facility .sa-report-grid{grid-template-columns:1fr}.sa-report-page.is-single-facility .sa-filters{grid-template-columns:repeat(3,minmax(130px,1fr)) auto}

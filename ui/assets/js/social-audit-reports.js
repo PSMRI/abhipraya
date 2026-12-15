@@ -24,6 +24,20 @@
     if ([...select.options].some((item) => item.value === selected)) select.value = selected;
   }
 
+  function applySingleFacilityView() {
+    if (facilities.length !== 1) return;
+    const facility = facilities[0];
+    $('sa-facility').value = String(facility.facilityNIN || '');
+    $('sa-district').closest('label').hidden = true;
+    $('sa-facility').closest('label').hidden = true;
+    document.querySelector('.sa-report-page')?.classList.add('is-single-facility');
+    document.querySelector('.sa-side')?.setAttribute('hidden', '');
+    const title = document.querySelector('.sa-report-title h1');
+    const subtitle = document.querySelector('.sa-report-subtitle');
+    if (title) title.textContent = 'My Facility Social Audit Dashboard';
+    if (subtitle) subtitle.textContent = `${facility.facilityName || 'My facility'} · Social Audit reporting`;
+  }
+
   function indicatorMarkup(item) {
       const score = Number(item.compliance) || 0;
       const style = scoreClass(score);
@@ -100,6 +114,7 @@
         .sort((left, right) => String(left[1]).localeCompare(String(right[1])))
         .forEach(([code, name]) => $('sa-district').add(new Option(name, code)));
       setFacilityOptions();
+      applySingleFacilityView();
       await loadReport();
     } catch (error) { message(error.message); }
   }
